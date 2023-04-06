@@ -1,6 +1,6 @@
 ### Setting up a touch point
 
-Adding touch points to your avatar is rather easy, simply drag the touchpoint prefab under /PiShockBand/Prefabs/TouchPoint to the root of your avatar like you did with the watch prefab. Afterwards you should just have to set the Root Transform of the Contact Reciver component to the bone transform where you want your touch point to be and adjust the radius of the touch point.
+Adding touch points to your avatar is rather easy, simply drag the touch point prefab under /PiShockBand/Prefabs/TouchPoint to the root of your avatar like you did with the watch prefab. Afterwards you should just have to set the Root Transform of the Contact Reciver component to the bone transform where you want your touch point to be and adjust the radius of the touch point.
 
 This is how it should look:
 
