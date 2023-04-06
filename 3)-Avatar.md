@@ -1,5 +1,5 @@
 ### Setting up the basics
-First we have to add the PiShock parameters to your expressions menu. To do this, open your avatar project with Unity and import the "PiShockUnity.unitypackage". In your project you will now find a folder called Imports which contains the PiShockBand folder. Go to the Examples folder in there, there you will find PiBandPramaters.asset. Add all parameters in this file to your avatars parameter file.
+First we have to add the PiShock parameters to your expressions menu. To do this, open your avatar project with Unity and import the "PiShockUnity.unitypackage". In your project you will now find a folder called Imports which contains the PiShockBand folder. Go to the Examples folder in there, there you will find PiBandParameters.asset. Add all parameters in this file to your avatars parameter file.
 
 Parameters to add:
 
