@@ -12,6 +12,7 @@ The safety settings below can be set up to you personal preferences. Afterwards 
 
 ### The created config
 The config file is located at %appdata%/PiShock-OSC. Following is an explanation of all values, normally you shouldn't have to edit the config by hand.
+
 Section "API":
 * APITOKEN: Paste your PiShock API key here. You can get it from here: https://pishock.com/#/account
 * USERNAME: Put your PiShock username here. It will be shown as the person calling the command over the API.
